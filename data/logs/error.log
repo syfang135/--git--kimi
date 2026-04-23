@@ -1,0 +1,39 @@
+2026-04-23 17:38:54,162 [ERROR] 未捕获异常:
+Traceback (most recent call last):
+  File "D:\Git-demo\过控git作业kimi\src\main.py", line 70, in <module>
+    main()
+  File "D:\Git-demo\过控git作业kimi\src\main.py", line 55, in main
+    main_win = MainWindow()
+               ^^^^^^^^^^^^
+  File "D:\Git-demo\过控git作业kimi\src\ui\main_window.py", line 60, in __init__
+    self._init_ui()
+  File "D:\Git-demo\过控git作业kimi\src\ui\main_window.py", line 73, in _init_ui
+    self.setStatusBar(self.status)
+TypeError: setStatusBar(self, statusbar: QStatusBar|None): argument 1 has unexpected type 'StatusBar'
+
+2026-04-23 18:25:06,359 [ERROR] 未捕获异常:
+Traceback (most recent call last):
+  File "D:\Git-demo\过控git作业kimi\src\main.py", line 70, in <module>
+    main()
+  File "D:\Git-demo\过控git作业kimi\src\main.py", line 55, in main
+    main_win = MainWindow()
+               ^^^^^^^^^^^^
+  File "D:\Git-demo\过控git作业kimi\src\ui\main_window.py", line 60, in __init__
+    self._init_ui()
+  File "D:\Git-demo\过控git作业kimi\src\ui\main_window.py", line 73, in _init_ui
+    self.setStatusBar(self.status)
+TypeError: setStatusBar(self, statusbar: QStatusBar|None): argument 1 has unexpected type 'StatusBar'
+
+2026-04-23 18:25:55,832 [ERROR] 未捕获异常:
+Traceback (most recent call last):
+  File "D:\Git-demo\过控git作业kimi\src\main.py", line 70, in <module>
+    main()
+  File "D:\Git-demo\过控git作业kimi\src\main.py", line 55, in main
+    main_win = MainWindow()
+               ^^^^^^^^^^^^
+  File "D:\Git-demo\过控git作业kimi\src\ui\main_window.py", line 60, in __init__
+    self._init_ui()
+  File "D:\Git-demo\过控git作业kimi\src\ui\main_window.py", line 73, in _init_ui
+    self.setStatusBar(self.status)
+TypeError: setStatusBar(self, statusbar: QStatusBar|None): argument 1 has unexpected type 'StatusBar'
+
